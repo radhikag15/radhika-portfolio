@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Radhika Gupta — MCA student and aspiring web developer skilled in HTML, CSS, JavaScript, PHP and MySQL.">
+  <title>Radhika Gupta | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header">
+      <a class="logo" href="#home" aria-label="Radhika Gupta home"><span>R</span>G.</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link nav-contact">Contact me <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> MCA STUDENT · ASPIRING WEB DEVELOPER</p>
+          <h1>Hi, I'm <span class="gradient-text">Radhika Gupta.</span><br> I build for the <span class="outline-text">web.</span></h1>
+          <p class="hero-description">I’m an MCA student who enjoys turning ideas into clean, useful and responsive web experiences. I’m building my skills in front-end development, PHP and databases.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button button-secondary" href="#contact">Let's connect</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>05</strong><span>Core technologies</span></div>
+            <i></i>
+            <div><strong>2027</strong><span>Expected MCA completion</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="profile-frame">
+            <!-- Replace assets/profile.jpg with your own square photo. -->
+            <img src="assets/profile.jpg" alt="Portrait of Radhika Gupta" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="photo-fallback">RG</div>
+          </div>
+          <div class="floating-card card-code"><span class="code-dot"></span> Building something new</div>
+          <div class="floating-card card-role"><span>✦</span> Web development</div>
+          <div class="visual-caption">CURIOUS MIND. CONTINUOUS LEARNING.</div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">my journey.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead">I’m a postgraduate student with a foundation in computer applications and a growing passion for web development.</p>
+            <p>I completed my Bachelor of Computer Applications (BCA) and am currently pursuing my Master of Computer Applications (MCA) at NSHM Durgapur. I enjoy learning how websites work, writing code and improving my projects step by step.</p>
+            <p>My current focus is strengthening my programming fundamentals and creating practical projects using HTML, CSS, JavaScript, PHP and MySQL. I’m open to entry-level opportunities and internships where I can learn, contribute and grow.</p>
+            <a class="text-link" href="#contact">Have an opportunity? Let's talk <span>↗</span></a>
+          </div>
+          <div class="about-panel reveal">
+            <div class="panel-top"><span>QUICK PROFILE</span><span class="panel-symbol">✳</span></div>
+            <div class="profile-row"><span>Education</span><strong>MCA · 2025–2027</strong></div>
+            <div class="profile-row"><span>Undergraduate</span><strong>BCA · 2022–2025</strong></div>
+            <div class="profile-row"><span>Based in</span><strong>West Bengal, India</strong></div>
+            <div class="profile-row"><span>Interests</span><strong>Web · Software · Databases</strong></div>
+            <div class="availability"><span class="status-dot"></span> Open to learning and opportunities</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading reveal"><p class="eyebrow">02 / MY TOOLKIT</p><h2>Skills I'm <span class="gradient-text">working with.</span></h2><p class="section-subtitle">A growing toolkit for building responsive and database-driven web applications.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon orange">5</div><h3>HTML</h3><p>Semantic page structure, forms and accessible content.</p><span class="skill-tag">FRONT END</span></article>
+          <article class="skill-card reveal"><div class="skill-icon blue">✳</div><h3>CSS</h3><p>Responsive layouts, styling, transitions and visual design.</p><span class="skill-tag">FRONT END</span></article>
+          <article class="skill-card reveal"><div class="skill-icon yellow">JS</div><h3>JavaScript</h3><p>DOM manipulation, events and interactive web features.</p><span class="skill-tag">PROGRAMMING</span></article>
+          <article class="skill-card reveal"><div class="skill-icon purple">PHP</div><h3>PHP</h3><p>Server-side scripting and handling form-based workflows.</p><span class="skill-tag">BACK END</span></article>
+          <article class="skill-card reveal"><div class="skill-icon green">DB</div><h3>MySQL</h3><p>Relational database concepts, queries and data management.</p><span class="skill-tag">DATABASE</span></article>
+        </div>
+        <p class="skills-note">Skill levels are intentionally not rated here; I’m continuously practising and improving.</p>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects & <span class="gradient-text">practice.</span></h2><p class="section-subtitle">A place to showcase what I’ve built and what I’m learning. Add your live links and repositories before sharing this portfolio.</p></div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-art art-one"><span class="art-label">COLLEGE PROJECT</span><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><b>MANTHAN</b><span>NOVA</span><div class="mock-lines"><i></i><i></i><i></i></div></div></div></div>
+            <div class="project-info"><div class="project-topline"><span>01 — ACADEMIC PROJECT</span><span>↗</span></div><h3>Manthan Nova</h3><p>A college project presentation. Add a concise description of the problem it solves, your contribution, and the main features you implemented.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="#contact">Ask me about this project ↗</a></div></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art art-two"><span class="art-label">PRACTICE PROJECT</span><div class="tic-board"><b>X</b><b>O</b><b>X</b><b>O</b><b>X</b><b>O</b><b>O</b><b>X</b><b>O</b></div></div>
+            <div class="project-info"><div class="project-topline"><span>02 — FRONT END PRACTICE</span><span>↗</span></div><h3>Tic Tac Toe Game</h3><p>A browser-based game idea to practise JavaScript logic, click events, game state and DOM updates. Add your finished demo and code links when ready.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="#contact">Ask me about this project ↗</a></div></div>
+          </article>
+          <article class="project-card project-placeholder reveal">
+            <div class="project-art art-three"><span class="art-label">YOUR NEXT PROJECT</span><div class="database-visual"><span>▤</span><i></i><i></i><i></i></div></div>
+            <div class="project-info"><div class="project-topline"><span>03 — UPCOMING</span><span>✦</span></div><h3>PHP & MySQL Application</h3><p>Use this space for a CRUD application, student management system or another database-backed project after you complete it.</p><div class="tag-list"><span>PHP</span><span>MySQL</span><span>CRUD</span></div><div class="project-links"><a href="#contact">Project details coming soon</a></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education-section" id="education">
+        <div class="section-heading reveal"><p class="eyebrow">04 / EDUCATION</p><h2>My learning <span class="gradient-text">path.</span></h2></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="timeline-date">2025 — 2027 <span>EXPECTED</span></div><div class="timeline-marker"></div><div class="timeline-content"><h3>Master of Computer Applications (MCA)</h3><p class="institution">NSHM Durgapur</p><p>Postgraduate study in computer applications, strengthening my knowledge of programming, software concepts, databases and application development.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-date">2022 — 2025</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Bachelor of Computer Applications (BCA)</h3><p class="institution">Asansol Girls' College · Kazi Nazrul University</p><p>Built my academic foundation in computer applications, programming and database concepts.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-date">2022</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Higher Secondary (Class XII)</h3><p class="institution">DAV Public School, Kanpur, Asansol</p><p>Completed higher secondary education.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-date">2020</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Secondary (Class X)</h3><p class="institution">DAV Public School, Kanpur, Asansol</p><p>Completed secondary education.</p></div></article>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="contact-glow"></div>
+        <div class="section-heading reveal"><p class="eyebrow">05 / GET IN TOUCH</p><h2>Let's create something <span class="gradient-text">meaningful.</span></h2><p class="section-subtitle">Have an internship, fresher opportunity, project idea or just want to connect? Send me a message.</p></div>
+        <div class="contact-grid">
+          <div class="contact-details reveal">
+            <a class="contact-item" href="mailto:radhikagupta9832@gmail.com
+            "><span class="contact-icon">✉</span><span><small>EMAIL</small><strong>radhikagupta9832@gmail.com</strong></span><b>↗</b></a>
+            <a class="contact-item" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span class="contact-icon">in</span><span><small>LINKEDIN</small><strong>Add your LinkedIn profile</strong></span><b>↗</b></a>
+            <a class="contact-item" href="https://github.com/" target="_blank" rel="noreferrer"><span class="contact-icon">⌘</span><span><small>GITHUB</small><strong>Add your GitHub profile</strong></span><b>↗</b></a>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="radhika gupta" required>
+            <label for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email" placeholder="radhikagupta9832@gmail.com" required>
+            <label for="visitorMessage">Message</label><textarea id="visitorMessage" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea>
+            <button class="button button-primary submit-button" type="submit">Prepare email <span>↗</span></button>
+            <p class="form-note" id="formNote">This opens your email app with the message filled in. Replace the placeholder email address first.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><a class="logo" href="#home"><span>R</span>G.</a><p>Designed & built with care by Radhika Gupta.</p><a href="#home" class="back-top">BACK TO TOP ↑</a><span class="copyright">© <span id="year"></span> RADHIKA GUPTA</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
